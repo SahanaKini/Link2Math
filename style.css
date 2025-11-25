@@ -1,0 +1,12 @@
+/* frontend/style.css */
+body { font-family: Arial, sans-serif; background:#f6f7fb; margin:0; padding:20px; color:#222; }
+.container { max-width:900px; margin:0 auto; }
+.controls { margin-bottom:10px; }
+.canvas-wrap { border:1px solid #ccc; background:#fff; display:flex; justify-content:center; align-items:center; min-height:360px; }
+canvas { max-width:100%; height:auto; cursor: crosshair; }
+.preview { margin-top:12px; }
+#previewContainer img { max-width:300px; border:1px solid #ddd; margin-right:8px; }
+#status { margin-top:12px; color: #006400; }
+.latex { margin-top:12px; display:flex; flex-direction:column; }
+#latexOutput { width:100%; min-height:120px; padding:8px; resize:vertical; border:1px solid #ccc; border-radius:4px; font-family:monospace; font-size:14px; }
+#copyLatexBtn { margin-top:8px; padding:8px 12px; }

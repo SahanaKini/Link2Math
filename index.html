@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Image Snipper</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Image Snipper</h2>
+
+    <div class="controls">
+      <input id="fileInput" type="file" accept="image/*" />
+      <button id="uploadCroppedBtn" disabled>Upload Cropped</button>
+    </div>
+
+    <div class="canvas-wrap">
+      <canvas id="canvas"></canvas>
+    </div>
+
+    <div class="preview">
+      <h3>Preview</h3>
+      <div id="previewContainer"></div>
+    </div>
+
+    <div class="latex">
+      <h3>LaTeX Result</h3>
+      <textarea id="latexOutput" readonly></textarea>
+      <button id="copyLatexBtn" disabled>Copy LaTeX</button>
+    </div>
+
+    <div id="status"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

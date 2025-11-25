@@ -1,0 +1,7 @@
+
+# optional
+# pytesseract
+Flask>=2.0
+Pillow>=9.0
+requests>=2.0
+python-dotenv>=0.21
